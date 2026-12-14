@@ -1,6 +1,7 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/iamaritrasaha/iamaritrasaha/main/assets/profile-banner.svg" alt="Aritra Saha. Software, systems and embedded development." width="100%">
 </p>
+
 <p align="center">
   <a href="https://iamaritrasaha.github.io"><img src="https://img.shields.io/badge/Website-263B3B?style=flat-square&logo=googlechrome&logoColor=E6F3EF" alt="Website"></a>
   <a href="https://github.com/iamaritrasaha"><img src="https://img.shields.io/badge/GitHub-263B3B?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub"></a>
@@ -12,22 +13,15 @@ I'm Aritra. I build software across desktop systems, developer tools, and embedd
 
 ## Currently building
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>⚡ PulseShift OTA</strong><br>
-      <sub>ESP32 · BLUETOOTH LE · SIGNED OTA</sub><br>
-      Signed firmware releases for the PulseShift smart shift-light controller, with a verified update path from the Android app to the ESP32.<br>
-      <a href="https://github.com/iamaritrasaha/PulseShift-OTA">Repository</a> · <a href="https://github.com/iamaritrasaha/PulseShift-OTA/releases">Releases</a>
-    </td>
-    <td width="50%" valign="top">
-      <strong>🔧 TwinSignal</strong><br>
-      <sub>ESP32-C3 · WS2812B · BLE</sub><br>
-      Dual-strip brake and turn-indicator firmware with independent LED control, Wokwi simulation, BLE configuration, and signed OTA. Active development.<br>
-      <a href="https://github.com/iamaritrasaha/TwinSignal">Repository</a>
-    </td>
-  </tr>
-</table>
+**⚡ [PulseShift OTA](https://github.com/iamaritrasaha/PulseShift-OTA)**  
+<sub>ESP32 · BLUETOOTH LE · SIGNED OTA</sub>  
+Signed firmware releases for the PulseShift smart shift-light controller, with a verified update path from the Android app to the ESP32.  
+[Repository](https://github.com/iamaritrasaha/PulseShift-OTA) · [Releases](https://github.com/iamaritrasaha/PulseShift-OTA/releases)
+
+**🔧 [TwinSignal](https://github.com/iamaritrasaha/TwinSignal)**  
+<sub>ESP32-C3 · WS2812B · BLE</sub>  
+Dual-strip brake and turn-indicator firmware with independent LED control, Wokwi simulation, BLE configuration, and signed OTA. Currently in development.  
+[Repository](https://github.com/iamaritrasaha/TwinSignal)
 
 ## More projects
 
