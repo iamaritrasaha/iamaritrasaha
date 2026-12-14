@@ -1,45 +1,42 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/iamaritrasaha/iamaritrasaha/main/assets/profile-banner.svg" alt="Aritra Saha. Software, systems and embedded development." width="100%">
+  <img src="https://raw.githubusercontent.com/iamaritrasaha/iamaritrasaha/main/assets/profile-banner.svg" alt="Aritra Saha | Software, Systems, Embedded" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://iamaritrasaha.github.io"><img src="https://img.shields.io/badge/Website-263B3B?style=flat-square&logo=googlechrome&logoColor=E6F3EF" alt="Website"></a>
-  <a href="https://github.com/iamaritrasaha"><img src="https://img.shields.io/badge/GitHub-263B3B?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub"></a>
-  <a href="https://www.linkedin.com/in/iamaritrasaha/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn"></a>
-  <a href="https://www.instagram.com/iamaritrasaha/"><img src="https://img.shields.io/badge/Instagram-9B4B70?style=flat-square&logo=instagram&logoColor=FFFFFF" alt="Instagram"></a>
+  <a href="https://iamaritrasaha.github.io">Website</a> &nbsp; · &nbsp;
+  <a href="https://github.com/iamaritrasaha">GitHub</a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/iamaritrasaha/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://www.instagram.com/iamaritrasaha/">Instagram</a>
 </p>
 
-I'm Aritra. I build software across desktop systems, developer tools, and embedded devices. I enjoy understanding how things work, solving practical problems, and making reliable things.
+## Hi, I'm Aritra.
 
-## Currently building
+I enjoy building software and understanding the systems behind it. My work spans desktop applications, developer tools, and embedded devices. I value thoughtful engineering, practical solutions, and learning by building.
 
-**⚡ [PulseShift OTA](https://github.com/iamaritrasaha/PulseShift-OTA)**  
-<sub>ESP32 · BLUETOOTH LE · SIGNED OTA</sub>  
+## What I'm building
+
+**[PulseShift OTA](https://github.com/iamaritrasaha/PulseShift-OTA)**  
+`ESP32` · `Bluetooth LE` · `Signed OTA`  
 Signed firmware releases for the PulseShift smart shift-light controller, with a verified update path from the Android app to the ESP32.  
 [Repository](https://github.com/iamaritrasaha/PulseShift-OTA) · [Releases](https://github.com/iamaritrasaha/PulseShift-OTA/releases)
 
-**🔧 [TwinSignal](https://github.com/iamaritrasaha/TwinSignal)**  
-<sub>ESP32-C3 · WS2812B · BLE</sub>  
+**[TwinSignal](https://github.com/iamaritrasaha/TwinSignal)**  
+`ESP32-C3` · `WS2812B` · `BLE`  
 Dual-strip brake and turn-indicator firmware with independent LED control, Wokwi simulation, BLE configuration, and signed OTA. Currently in development.  
 [Repository](https://github.com/iamaritrasaha/TwinSignal)
 
-## More projects
+## Selected work
 
-- **[SeeDL](https://github.com/iamaritrasaha/seedl)** · Python tools for scientific and model visualization.
-- **[Relay](https://github.com/iamaritrasaha/relay)** · Linux-first cross-device desktop software.
-- **[Foresight Labs](https://github.com/iamaritrasaha/foresight-labs)** · A studio for thoughtful, privacy-conscious digital products.
+- **[SeeDL](https://github.com/iamaritrasaha/seedl)** · Python tooling for scientific and model visualization.
+- **[Relay](https://github.com/iamaritrasaha/relay)** · Linux-first software for connecting phones, computers, and nearby devices.
+- **[Foresight Labs](https://github.com/iamaritrasaha/foresight-labs)** · A studio exploring thoughtful, privacy-conscious digital products.
 
-## Toolkit
+## Tools & interests
 
-<p>
-  <img src="https://img.shields.io/badge/Python-263B3B?style=flat-square&logo=python&logoColor=FFD43B" alt="Python">
-  <img src="https://img.shields.io/badge/C%2B%2B-263B3B?style=flat-square&logo=cplusplus&logoColor=659AD2" alt="C++">
-  <img src="https://img.shields.io/badge/Dart-263B3B?style=flat-square&logo=dart&logoColor=55C2E8" alt="Dart">
-  <img src="https://img.shields.io/badge/Flutter-263B3B?style=flat-square&logo=flutter&logoColor=55C2E8" alt="Flutter">
-  <img src="https://img.shields.io/badge/Rust-263B3B?style=flat-square&logo=rust&logoColor=FFFFFF" alt="Rust">
-  <img src="https://img.shields.io/badge/Linux-263B3B?style=flat-square&logo=linux&logoColor=FCC624" alt="Linux">
-  <img src="https://img.shields.io/badge/ESP32-263B3B?style=flat-square&logo=espressif&logoColor=E7352C" alt="ESP32">
-  <img src="https://img.shields.io/badge/Git-263B3B?style=flat-square&logo=git&logoColor=F05032" alt="Git">
+Python · C++ · Dart · Flutter · Rust · Linux · GNOME · ESP32 · Git
+
+Embedded systems · Desktop software · Developer tooling · Open source
+
+<p align="center">
+  <em>Curiosity keeps me exploring. Building keeps me learning.</em>
 </p>
-
-<sub>Embedded systems · Desktop software · Developer tooling · Open source</sub>
