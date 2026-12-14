@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="Aritra Saha — Software, Systems, Embedded" width="100%">
+  <img src="assets/profile-banner.svg" alt="Aritra Saha => Software, Systems, Embedded" width="100%">
 </p>
 
 <p align="center">
