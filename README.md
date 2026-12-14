@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  I build software and explore how it works end to end — from Linux and GNOME on the desktop to microcontroller firmware. Drawn to systems engineering, embedded projects, developer tooling, and open source.
+  I build software and explore how it works end to end from Linux and GNOME on the desktop to microcontroller firmware. Drawn to systems engineering, embedded projects, developer tooling, and open source.
 </p>
 
 ## On the bench
