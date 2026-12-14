@@ -33,9 +33,9 @@ Active embedded development project for dual-strip brake and turn indicators. Co
 
 ## Tools & interests
 
-- **Languages & UI** — `Python` `C++` `Dart` `Flutter` `Rust`
-- **Systems & hardware** — `Linux` `GNOME` `ESP32` `Bluetooth LE` `Git`
-- **Domains** — Systems engineering · Embedded firmware · Developer tooling · Open source
+- **Languages & UI**: `Python` `C++` `Dart` `Flutter` `Rust`
+- **Systems & hardware**: `Linux` `GNOME` `ESP32` `Bluetooth LE` `Git`
+- **Domains**: Systems engineering · Embedded firmware · Developer tooling · Open source
 
 <br>
 
